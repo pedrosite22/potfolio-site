@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PH Design Studio — Portfólio</title>
+  <meta name="description" content="Portfólio profissional de design gráfico e desenvolvimento de sites." />
+  <style>
+    :root{
+      --bg:#000;
+      --card:#0b0b0b;
+      --muted:#9b9b9b;
+      --accent:#ffffff;
+      --radius:14px;
+      --gap:18px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;background:var(--bg);color:var(--accent);-webkit-font-smoothing:antialiased}
+
+    .container{max-width:1100px;margin:0 auto;padding:36px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .avatar{width:72px;height:72px;border-radius:10px;overflow:hidden;flex:0 0 72px;background:#111;display:flex;align-items:center;justify-content:center}
+    .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+    h1{margin:0;font-size:20px;letter-spacing:0.6px}
+    .tag{font-size:12px;color:var(--muted);}
+
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:14px}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;margin-top:44px;align-items:center}
+    .hero-card{background:linear-gradient(180deg,#070707, #0f0f0f);padding:28px;border-radius:16px}
+    .hero-title{font-size:28px;margin:0 0 8px}
+    .hero-sub{color:var(--muted);margin:0 0 18px}
+    .cta{display:inline-block;padding:12px 18px;border-radius:10px;background:var(--accent);color:#000;text-decoration:none;font-weight:600}
+
+    .bio{color:var(--muted);line-height:1.6}
+
+    .profile-card{display:flex;flex-direction:column;align-items:center;gap:12px;padding:18px;border-radius:12px;background:var(--card)}
+    .profile-card .name{font-weight:700}
+    .badge{font-size:12px;color:var(--muted);}
+
+    /* Portfolio */
+    .section{margin-top:40px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+    .project{background:linear-gradient(180deg,#0a0a0a,#121212);padding:12px;border-radius:12px;transition:transform .26s ease,box-shadow .26s ease}
+    .project:hover{transform:translateY(-8px);box-shadow:0 10px 30px rgba(0,0,0,.6)}
+    .project .img{height:140px;border-radius:8px;background:linear-gradient(90deg,#222,#111);display:flex;align-items:center;justify-content:center;color:var(--muted)}
+    .project h3{margin:10px 0 6px;font-size:16px}
+    .project p{margin:0;color:var(--muted);font-size:13px}
+
+    /* Services */
+    .services{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
+    .service{background:#0b0b0b;padding:12px;border-radius:10px;min-width:160px}
+    .service h4{margin:0 0 6px}
+    .service p{margin:0;color:var(--muted);font-size:13px}
+
+    /* Contact */
+    .contact{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;text-decoration:none;font-weight:600}
+    .btn.wa{background:#25D366;color:#000}
+    .btn.insta{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:#fff}
+
+    footer{margin-top:48px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;align-items:center}
+    .ai-badge{font-size:12px;padding:6px 8px;border-radius:999px;background:#111;color:var(--muted)}
+
+    /* fixed whatsapp */
+    .whatsapp-fixed{position:fixed;right:18px;bottom:18px;z-index:1000}
+
+    @media (max-width:960px){
+      .hero{grid-template-columns:1fr;}
+      nav{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar" aria-hidden="true">
+          <!-- imagem de perfil fornecida pelo usuário -->
+          <img src="ph.png" alt="Foto de perfil PH Design Studio" />
+        </div>
+        <div>
+          <h1>PH Design Studio</h1>
+          <div class="tag">Design Gráfico • Desenvolvimento de Sites • Agência</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card">
+          <h2 class="hero-title">Design Gráfico &amp; Sites Profissionais</h2>
+          <p class="hero-sub">Faço parte de uma agência que entrega sites modernos, funcionais e com foco em resultado. Tudo com estética refinada e usabilidade pensada para converter visitantes em clientes.</p>
+          <p class="bio">Exemplo de serviços: criação de sites responsivos, lojas virtuais, identidade visual, banners, posts para redes sociais e suporte técnico. Cada projeto é tratado com briefing, planejamento e entrega final otimizada.</p>
+          <div style="margin-top:18px">
+            <a class="cta" href="#contato">Solicitar orçamento</a>
+          </div>
+        </div>
+
+        <aside class="profile-card">
+          <div style="width:120px;height:120px;border-radius:12px;overflow:hidden;background:#000"><img src="ph.png" alt="perfil" style="width:100%;height:100%;object-fit:cover"/></div>
+          <div class="name">PH Design Studio</div>
+          <div class="badge">Agência parceira • Sites profissionais</div>
+          <div style="font-size:13px;color:var(--muted);text-align:center">Atendimento por WhatsApp e Instagram. Portfólio atualizado com os melhores projetos.</div>
+        </aside>
+      </section>
+
+      <section id="AÇAITERIA" class="section">
+        <h3>AÇAITERIA</h3>
+        <div class="grid" style="margin-top:12px">
+          <!-- Projetos de exemplo gerados por IA - substitua por seus projetos reais -->
+          <article class="project">
+            <img src="acai.png" width="300x75px">Projeto 1</div>
+            <h3>HAMBURGUERIA</h3>
+            
+          </article>
+
+          <article class="project">
+            <img src="logo.png" width="300x75px">Projeto 2
+           
+          
+          </article>
+          <h3>  BARBEARIA  </h3>
+
+          <article class="project">
+            <img src="barbearia.png"
+            width="200x75px">
+            Projeto 3
+            </div>
+            
+            
+            
+          </article>
+
+          
+        </div>
+      </section>
+
+      <section id="servicos" class="section">
+        <h3>Serviços</h3>
+        <div class="services">
+          <div class="service">
+            <h4>Criação de sites profissionais</h4>
+            <p>Sites responsivos, SEO inicial, otimização de performance.</p>
+          </div>
+          <div class="service">
+            <h4>Design Gráfico</h4>
+            <p>Identidade visual, logos, banners e material para impressão.</p>
+          </div>
+          <div class="service">
+            <h4>Social Media</h4>
+            <p>Templates para feed, stories e artes promocionais.</p>
+          </div>
+          <div class="service">
+            <h4>Manutenção & Suporte</h4>
+            <p>Atualizações, backups e otimizações técnicas.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="section">
+        <h3>Contato</h3>
+        <p style="color:var(--muted)">Entre em contato pelo WhatsApp ou visite nosso Instagram. Atendimento profissional em parceria com agência.</p>
+
+        <div class="contact" style="margin-top:12px">
+          <a class="btn wa" id="waBtn" href="https://wa.me/558393657395" target="_blank" rel="noreferrer">📲 WhatsApp</a>
+          <a class="btn insta" href="https://www.instagram.com/phdesign.studio?igsh=MTV5aGZsZDdqcTZ1Zw==" target="_blank" rel="noreferrer">📸 Instagram</a>
+        </div>
+
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© <span id="year"></span> PH Design Studio • Todos os direitos reservados</div>
+      <div style="display:flex;gap:12px;align-items:center">
+        <div class="ai-badge">Feito por pedro</div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- botão whatsapp fixo -->
+  <div class="whatsapp-fixed">
+    <a href="https://wa.me/558393657395" target="_blank" rel="noreferrer">
+      <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512' width='56' height='56'><path fill='%2325D366' d='M380.9 97.1C339-13.3 264.8-10.7 226.9 9.1 189.6 28.5 152.9 64.1 117.6 99.2 83.7 133.3 55.5 160.9 38.4 209.8 18.2 267.2 21.9 330.9 49 386.5c2.7 5 6.6 10.3 11.3 14.8 8.8 8.5 21.3 12.8 33.6 8.6l41.4-14.5c12.2-4.3 24.6-9.3 37.4-10.1 21.7-1.6 44.5 9.6 58 24.8 31.9 34.8 64.1 66 104.6 84.9 21 9.7 43.3 12.7 64.7 8.4 52.6-9.8 95.4-57.2 110.2-111.6 20.4-79.2-10.9-162.8-64.9-216.6z'/></svg>" alt="WhatsApp" style="width:56px;height:56px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.6);display:block"/>
+    </a>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.addEventListener('DOMContentLoaded', function(){
+      document.querySelectorAll('.hero-card, .profile-card, .project').forEach(function(el,i){
+        el.style.opacity = 0;
+        el.style.transform = 'translateY(6px)';
+        setTimeout(function(){
+          el.style.transition = 'opacity .6s ease, transform .6s ease';
+          el.style.opacity = 1;
+          el.style.transform = 'translateY(0)';
+        }, 120 * i);
+      });
+    });
+  </script>
+</body>
+</html>
